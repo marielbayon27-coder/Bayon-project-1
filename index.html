@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Mariel Bayon, BSIT student at Kabankalan Catholic College Inc.">
+    <title>Mariel Bayon | BSIT Student Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/3.jpg">
+    <meta name="theme-color" content="#c9b8e8">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">MB<span>.</span></a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#home" class="nav__link">Home</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#education" class="nav__link">Education</a></li>
+                <li><a href="#goals" class="nav__link">Goals</a></li>
+                <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <p class="hero__greeting">Hello, I'm</p>
+                    <h1 class="hero__name">Mariel Bayon</h1>
+                    <h2 class="hero__subtitle">2nd Year BSIT Student</h2>
+                    <p class="hero__tagline">"Learning, Building, and Growing Through Technology."</p>
+                    <p class="hero__intro">
+                        A Bachelor of Science in Information Technology student at
+                        Kabankalan Catholic College Inc., passionate about programming,
+                        web development, and solving problems with technology.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#projects" class="btn btn--primary">View My Projects</a>
+                        <a href="#contact" class="btn btn--outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <!-- Replace with your own photo -->
+                    <img class="profile-img" src="assets/3.jpg"
+                         alt="Profile photo placeholder for Mariel Bayon">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title"><span>About Me</span></h2>
+                <div class="about__content">
+                    <p>
+                        Hello! I'm Mariel Bayon, a second-year Bachelor of Science in
+                        Information Technology student at Kabankalan Catholic College Inc.
+                        I am currently developing my knowledge and skills in information
+                        technology, particularly in programming, web development, and
+                        computer-related technologies.
+                    </p>
+                    <p>
+                        As an IT student, I enjoy learning how technology works and exploring
+                        how it can be used to solve everyday problems. I believe that every
+                        project and learning experience helps me improve my technical
+                        abilities, creativity, and problem-solving skills.
+                    </p>
+                    <p>
+                        My goal is to continue growing as an IT student, gain practical
+                        experience, and prepare myself for a future career in the technology
+                        industry.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section__title"><span>Skills</span></h2>
+                <p class="section__subtitle">Skills I'm currently learning and practicing as a student.</p>
+                <div class="skills__grid">
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Structuring web pages with semantic markup.</p>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Styling layouts, colors, and responsive design.</p>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Java</h3>
+                        <p>Learning object-oriented programming fundamentals.</p>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>PHP Fundamentals</h3>
+                        <p>Basic server-side scripting concepts.</p>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>MySQL</h3>
+                        <p>Introduction to databases and simple queries.</p>
+                        <span class="skill-tag">Database</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Computer Literacy</h3>
+                        <p>Confident with computers, office tools, and everyday tech.</p>
+                        <span class="skill-tag">General IT</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Basic Troubleshooting</h3>
+                        <p>Identifying and solving common hardware and software issues.</p>
+                        <span class="skill-tag">General IT</span>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Problem-Solving</h3>
+                        <p>Analyzing issues and finding practical solutions step by step.</p>
+                        <span class="skill-tag">General IT</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title"><span>Projects</span></h2>
+                <p class="section__subtitle">Sample academic projects built during my studies.</p>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <div class="project-card__badge">Personal Project</div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            This website — a clean, responsive portfolio built with HTML,
+                            CSS, and JavaScript to showcase my work and learning journey.
+                        </p>
+                        <span class="project-card__tech">HTML · CSS · JavaScript</span>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__badge">Academic Project</div>
+                        <h3>Student Information Management System</h3>
+                        <p>
+                            A class project for managing student records, built to practice
+                            database design and server-side scripting with PHP and MySQL.
+                        </p>
+                        <span class="project-card__tech">PHP · MySQL</span>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__badge">Practice Project</div>
+                        <h3>Simple Calculator</h3>
+                        <p>
+                            A beginner programming exercise for practicing basic logic,
+                            arithmetic operations, and user input handling in Java.
+                        </p>
+                        <span class="project-card__tech">Java</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section" id="education">
+            <div class="container">
+                <h2 class="section__title"><span>Education</span></h2>
+                <div class="education__card">
+                    <div class="education__icon">🎓</div>
+                    <div class="education__info">
+                        <h3>Kabankalan Catholic College Inc.</h3>
+                        <p class="education__address">Guanzon St., Brgy. 1, Kabankalan City, Negros Occidental</p>
+                        <ul class="education__details">
+                            <li><strong>Course:</strong> Bachelor of Science in Information Technology (BSIT)</li>
+                            <li><strong>Year Level:</strong> 2nd Year College</li>
+                            <li><strong>School:</strong> Kabankalan Catholic College Inc.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section class="goals section" id="goals">
+            <div class="container">
+                <h2 class="section__title"><span>Goals</span></h2>
+                <p class="section__subtitle">What I'm working toward as a BSIT student.</p>
+                <div class="goals__grid">
+                    <div class="goal-card">
+                        <h3>Academic Goals</h3>
+                        <ul>
+                            <li>Improve programming and web development skills.</li>
+                            <li>Build more practical IT projects.</li>
+                            <li>Gain experience working with real-world technologies.</li>
+                        </ul>
+                    </div>
+                    <div class="goal-card">
+                        <h3>Career Goals</h3>
+                        <ul>
+                            <li>Become a competent IT professional.</li>
+                            <li>Prepare for a future career in the technology industry.</li>
+                            <li>Continue learning and growing throughout my studies.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title"><span>Contact</span></h2>
+                <p class="section__subtitle">Have a question or want to connect? Send me a message below.</p>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <h3>Email</h3>
+                            <!-- TODO: replace with Mariel's real email address -->
+                            <p class="contact__placeholder">marielbayon@gmail.com</p>
+                        </div>
+                        <div class="contact__item">
+                            <h3>Social Media</h3>
+                            <ul class="contact__links">
+                                <!-- TODO: replace # with real profile URLs -->
+                                <li><a href="#" class="contact__placeholder">Facebook — Mariel Bayon</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <form class="contact__form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary contact__submit">Send Message</button>
+                        <p class="form-status" id="formStatus" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Mariel Bayon. All rights reserved.</p>
+            <p class="footer__note">Built with HTML, CSS &amp; JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
